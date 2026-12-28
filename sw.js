@@ -20,7 +20,7 @@ const BG_CACHE = [
   '/assets/hero/crepe_dubai.webp',
   '/assets/hero/sweet_eclair.webp',
   '/assets/hero/sweet_cookies.webp',
-  '/assets/hero/soda_barbican.webp',
+  '/assets/hero/soda_barbican_rumman.webp',
   '/assets/hero/brownie_banana.webp',
   '/assets/hero/brownie_chocolate.webp',
   '/assets/hero/brownie_fondue.webp',

@@ -867,7 +867,6 @@ body {
       <button class="cat-btn" data-cat="cheesecake">🍰 تشيز كيك</button>
       <button class="cat-btn" data-cat="brownies">🍫 براونيز</button>
       <button class="cat-btn" data-cat="sweets">🍪 حلا وكوكيز</button>
-      <button class="cat-btn" data-cat="soda">🥤 المشروبات الغازية</button>
       <button class="cat-btn" data-cat="juices2">🍹 عصائر</button>
       <button class="cat-btn" data-cat="cocktail">🍹 كوكتيل</button>
       <button class="cat-btn" data-cat="smoothie">🥤 سموذي</button>
@@ -876,6 +875,7 @@ body {
       <button class="cat-btn" data-cat="energy">⚡ مشروبات الطاقة</button>
       <button class="cat-btn" data-cat="icedcoffee">☕ القهوة المثلجة</button>
       <button class="cat-btn" data-cat="frappe">🥤 الفرابيه</button>
+      <button class="cat-btn" data-cat="soda">🥤 المشروبات الغازية</button>
       <button class="cat-btn" data-cat="icecream">🍨 ايس كريم والفواكه والمكسرات</button>
       <button class="cat-btn" data-cat="hot2">☕ المشروبات الساخنة</button>
       <button class="cat-btn" data-cat="hookah">💨 الاراكيل</button>
@@ -1481,24 +1481,6 @@ body {
             <div class="pr-desc">كوكيز طازج بحبات الشوكولاتة</div>
           </div>
           <div class="pr-price">3,000 د.ع</div>
-        </div>
-      </div>
-
-      <!-- SODA -->
-      <div class="cat-group" data-cat="soda">
-        <div class="cat-group-title">🥤 المشروبات الغازية</div>
-
-        <div class="product-row"
-             data-img="assets/hero/soda_barbican.webp"
-             data-name="بربيكان"
-             data-desc="شراب شعير بارد ومنعش"
-             data-price="2,000 د.ع">
-          <div class="pr-icon">🥤</div>
-          <div class="pr-info">
-            <div class="pr-name">بربيكان</div>
-            <div class="pr-desc">شراب شعير بارد ومنعش</div>
-          </div>
-          <div class="pr-price">2,000 د.ع</div>
         </div>
       </div>
 
@@ -2371,6 +2353,24 @@ body {
         </div>
       </div>
 
+      <!-- SODA -->
+      <div class="cat-group" data-cat="soda">
+        <div class="cat-group-title">🥤 المشروبات الغازية</div>
+
+        <div class="product-row"
+             data-img="assets/hero/soda_barbican_rumman.webp"
+             data-name="بربيكان رمان"
+             data-desc="شراب شعير بارد بنكهة الرمان"
+             data-price="2,000 د.ع">
+          <div class="pr-icon">🥤</div>
+          <div class="pr-info">
+            <div class="pr-name">بربيكان رمان</div>
+            <div class="pr-desc">شراب شعير بارد بنكهة الرمان</div>
+          </div>
+          <div class="pr-price">2,000 د.ع</div>
+        </div>
+      </div>
+
       <!-- HOT2 -->
       <div class="cat-group" data-cat="hot2">
         <div class="cat-group-title">☕ المشروبات الساخنة</div>
@@ -2978,7 +2978,7 @@ catBtns.forEach(btn => {
 const mainTabs = document.querySelectorAll('.main-tab');
 const groupMap = {
   desserts: ['crepe','waffle','pancake','cheesecake','brownies','sweets','sansebastian','icecream'],
-  cold:     ['soda','juices2','cocktail','smoothie','milkshake','mojito','energy','icedcoffee','frappe'],
+  cold:     ['juices2','cocktail','smoothie','milkshake','mojito','energy','icedcoffee','frappe','soda'],
   hot:      ['hot2'],
   hookah:   ['hookah']
 };
